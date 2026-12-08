@@ -9,6 +9,7 @@ Análisis de la cartera de tarjetas de crédito de un banco para decidir a quié
 ## Ver el proyecto
 
 - **Dashboard interactivo:** [abrir en Tableau Public](https://public.tableau.com/views/Priorizacindecobranzasporprdidaesperada/Dashboard)
+- **Resumen ejecutivo:** [cartera-cobranzas-resumen-ejecutivo.pdf](docs/cartera-cobranzas-resumen-ejecutivo.pdf)
 - **Libro de Excel con el análisis:** [cartera-tarjetas-limpia.xlsx](data/cartera-tarjetas-limpia.xlsx)
 
 ## Pregunta de decisión
@@ -34,7 +35,7 @@ Con un equipo de cobranza limitado, ¿a quién contactar primero para proteger e
 
 ![Mapa de calor por segmento](dashboard/02-segmentos.png)
 
-5. **La pérdida esperada concentra el esfuerzo en la plata.** Con la misma cantidad de contactos, la lista por pérdida esperada cubre NT$ 78 millones más de saldo impago. Encuentra menos incumplidores porque prioriza a los que deben más: en promedio, cada incumplidor que encuentra debe NT$ 110.000, contra NT$ 51.000 en la lista tradicional.
+5. **La pérdida esperada prioriza a los clientes que más deben y más riesgo tienen.** Con la misma cantidad de contactos, la lista por pérdida esperada cubre NT$ 78 millones más de saldo impago. Encuentra menos incumplidores porque se concentra en los que tienen deudas más grandes: en promedio, cada incumplidor que encuentra debe NT$ 110.000, contra NT$ 51.000 en la lista tradicional.
 6. **La ventaja se mantiene con menos contactos.** Con 3.000 contactos, la lista por pérdida esperada cubre el 59,0% del saldo impago contra el 42,7% de la tradicional. El simulador del dashboard permite probar cualquier cantidad entre 1.000 y 15.000.
 
 ![Comparación de listas con el simulador](dashboard/03-comparacion.png)
@@ -104,12 +105,14 @@ analisis-cartera-cobranzas
 ├── data
 │   ├── cartera-tarjetas-original.xls     # datos tal como se descargaron
 │   └── cartera-tarjetas-limpia.xlsx      # datos con columnas calculadas y hojas de análisis
-└── dashboard
-    ├── dashboard-cartera-cobranzas.twbx  # libro de Tableau
-    ├── 01-dashboard.png                  # dashboard completo
-    ├── 02-segmentos.png                  # mapa de calor por segmento
-    ├── 03-comparacion.png                # comparación de las dos listas con el simulador
-    └── 04-excel-comparacion.png          # hoja Comparación del Excel
+├── dashboard
+│   ├── dashboard-cartera-cobranzas.twbx  # libro de Tableau
+│   ├── 01-dashboard.png                  # dashboard completo
+│   ├── 02-segmentos.png                  # mapa de calor por segmento
+│   ├── 03-comparacion.png                # comparación de las dos listas con el simulador
+│   └── 04-excel-comparacion.png          # hoja Comparación del Excel
+└── docs
+    └── cartera-cobranzas-resumen-ejecutivo.pdf
 ```
 
 **Hojas del libro de Excel:** Clientes (datos y columnas calculadas), Indicadores, Tramos, Cruce, Historial de pagos, Segmentos y Comparación. Cada hoja de análisis abre con la pregunta, el hallazgo y qué implica.
